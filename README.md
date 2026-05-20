@@ -23,3 +23,16 @@ Then open:
 ```text
 http://localhost:4173
 ```
+
+## New Security Features
+
+- Password validation
+- Session management
+- Audit logging
+- Protected authentication routes
+
+## Future Improvements
+
+- Two-factor authentication
+- Database encryption
+- JWT authentication
